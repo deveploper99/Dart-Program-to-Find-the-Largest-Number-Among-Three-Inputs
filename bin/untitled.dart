@@ -1,6 +1,7 @@
 import 'dart:io';
 
 void main() {
+  print("Welcom my GitHub Profile:");
 
   stdout.write("Please Enter Your First Number: ");
   int? a = int.tryParse(stdin.readLineSync()?? "");
@@ -11,7 +12,7 @@ void main() {
   stdout.write("Please Enter Your Third Number: ");
   int? c = int.tryParse(stdin.readLineSync()?? "");
 
-  if(a==null || b==null || c==null){
+  if(a==null || b==null || c==null){  // Null sefty
     print("Enter a valid Number:");
   }else{
     if (a == b && b == c) {
